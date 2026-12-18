@@ -20,10 +20,11 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - esmf ==${{ version }} nompi_*
     - pip
     - setuptools >=41
+    - wheel
     - setuptools-git-versioning
+    - esmf ==${{ version }} nompi_*
     # for testing
     - make
     - numpy
@@ -33,6 +34,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - numpy >=1.19,<3
+    - setuptools-git-versioning
     # skipping setuptools-git-versioning because this is really just a host dependency
     - esmf ==${{ version }}
 
