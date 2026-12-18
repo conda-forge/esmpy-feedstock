@@ -34,7 +34,6 @@ requirements:
   run:
     - python >=${{ python_min }}
     - numpy >=1.19,<3
-    - setuptools-git-versioning
     # skipping setuptools-git-versioning because this is really just a host dependency
     - esmf ==${{ version }}
 
